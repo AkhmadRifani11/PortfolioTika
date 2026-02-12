@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Tika Khairina Utami</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+    body{background:linear-gradient(135deg,#f3d9b1,#dba4d8);color:#333}
+
+    nav{position:sticky;top:0;background:#2f7d32;padding:15px;z-index:999}
+    .nav-container{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center}
+    .nav-links{display:flex;gap:20px}
+    nav a{color:white;text-decoration:none;font-weight:600;position:relative}
+    nav a.active::after{
+      content:'';position:absolute;left:0;bottom:-6px;width:100%;height:2px;background:#7ed957
+    }
+
+    .hamburger{display:none;font-size:24px;color:white;cursor:pointer}
+    .mobile-menu{display:none;flex-direction:column;background:#2f7d32;padding:15px}
+    .mobile-menu a{padding:10px 0;color:white;text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.2)}
+
+    header{padding:80px 20px 50px;text-align:center}
+    header h1{font-size:38px}
+    header h3{color:#2f7d32;margin-top:10px}
+
+    .download-btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 28px;
+      background:#2f7d32;
+      color:white;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:.3s;
+    }
+    .download-btn:hover{background:#256628;transform:scale(1.05)}
+
+    section{
+      padding:60px 20px;
+      max-width:1100px;
+      margin:auto;
+      opacity:0;
+      transform:translateY(30px);
+      transition:.7s ease;
+    }
+    section.show{opacity:1;transform:translateY(0)}
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:18px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.08);
+      margin-bottom:30px;
+      transition:.3s;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    h2{color:#2f7d32;margin-bottom:15px}
+
+    .profile{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+    .profile img{
+      width:230px;height:230px;object-fit:cover;
+      border-radius:50%;border:6px solid #7ed957;
+    }
+
+    ul{margin-left:20px;line-height:1.8}
+    .skill-item,.contact-item{display:flex;align-items:center;gap:10px;margin:10px 0}
+    .skill-item i,.contact-item i{color:#2f7d32}
+
+    footer{background:#2f7d32;color:white;text-align:center;padding:25px}
+
+    @media(max-width:768px){
+      .nav-links{display:none}
+      .hamburger{display:block}
+      .mobile-menu.show{display:flex}
+      header h1{font-size:26px}
+      .profile{flex-direction:column;text-align:center}
+      .profile img{width:180px;height:180px}
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div style="color:white;font-weight:700">Portfolio</div>
+    <div class="nav-links">
+      <a href="#about">Tentang</a>
+      <a href="#experience">Pengalaman</a>
+      <a href="#education">Pendidikan</a>
+      <a href="#certificate">Sertifikat</a>
+      <a href="#skill">Skill</a>
+      <a href="#hobby">Hobby</a>
+      <a href="#contact">Kontak</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">Tentang</a>
+    <a href="#experience">Pengalaman</a>
+    <a href="#education">Pendidikan</a>
+    <a href="#certificate">Sertifikat</a>
+    <a href="#skill">Skill</a>
+    <a href="#hobby">Hobby</a>
+    <a href="#contact">Kontak</a>
+  </div>
+</nav>
+
+<header>
+  <h1>TIKA KHAIRINA UTAMI, S.H.</h1>
+  <h3>MANAGER</h3>
+
+  <a href="CV_Tika_Khairina_Utami.pdf" download class="download-btn">
+    <i class="fa-solid fa-download"></i> Download CV
+  </a>
+</header>
+
+<!-- ===== ISI SECTION TIDAK DIUBAH ===== -->
+
+<section id="about">
+  <div class="card profile">
+    <img src="Foto1.jpeg">
+    <div class="profile-text">
+      <h2>Profile</h2>
+      <p>Saya adalah seorang lulusan hukum yang berdedikasi dengan pengalaman 1 tahun di lingkungan Polda dan pengalaman sebagai konsultan keuangan selama 3 tahun, serta pengalaman sebagai leader dalam asuransi syariah dibidang retail. Memiliki jiwa kepemimpinan, dapat berkomunikasi dengan baik, serta memberikan solusi cara pengelolaan keuangan beserta proteksi yang benar..</p>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="card">
+    <h2>Pengalaman</h2>
+    <ul>
+      <li>2021 - Polda Kalsel</li>
+      <li>2022 - PT Central Capital Futures</li>
+      <li>2022 - 2024 PT Takaful Keluarga Syariah</li>
+      <li>2025 - Leader TSM</li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <div class="card">
+    <h2>Pendidikan</h2>
+    <ul>
+      <li>MAN 2 Model Banjarmasin</li>
+      <li>UNLAM Banjarmasin - S1 Hukum</li>
+    </ul>
+  </div>
+</section>
+
+<section id="certificate">
+  <div class="card">
+    <h2>Sertifikat</h2>
+    <ul>
+      <li>Basic Competency Takaful Green House (2021)</li>
+      <li>Prestasi TFC Promosi TSM (2025)</li>
+      <li>Winner Year End Contest Malang (2025)</li>
+      <li>Winner Middle Contest Malaysia (2025)</li>
+      <li>Winner Year End Contest Padang (2025)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skill">
+  <div class="card">
+    <h2>Skill</h2>
+    <div class="skill-item"><i class="fa-solid fa-user-tie"></i>Kepemimpinan</div>
+    <div class="skill-item"><i class="fa-solid fa-comments"></i>Komunikasi Efektif</div>
+    <div class="skill-item"><i class="fa-solid fa-bolt"></i>Kerja Cepat & Efisien</div>
+    <div class="skill-item"><i class="fa-solid fa-chart-line"></i>Solusi Keuangan & Proteksi</div>
+  </div>
+</section>
+
+<section id="hobby">
+  <div class="card">
+    <h2>Hobby</h2>
+    <ul>
+      <li>Adventure</li>
+      <li>Automotive</li>
+      <li>Culinary</li>
+      <li>Hangout</li>
+      <li>Shopping</li>
+      <li>Sport</li>
+      <li>Travelling</li>
+      <li>Watching Movies</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>Contact</h2>
+    <div class="contact-item"><i class="fa-solid fa-phone"></i>0812-5475-7218</div>
+    <div class="contact-item"><i class="fa-solid fa-envelope"></i>tikautami735@gmail.com</div>
+    <div class="contact-item"><i class="fa-brands fa-instagram"></i>@tika_khairina</div>
+    <div class="contact-item"><i class="fa-solid fa-location-dot"></i>Jl. Raya Nakula No. 6</div>
+  </div>
+</section>
+
+<footer>
+  2026 Portfolio Tika Khairina Utami
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('show');
+}
+
+// scroll animation
+const sections=document.querySelectorAll("section");
+const navLinks=document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll",()=>{
+  sections.forEach(sec=>{
+    if(sec.getBoundingClientRect().top<window.innerHeight-120){
+      sec.classList.add("show");
+    }
+  });
+
+  sections.forEach(sec=>{
+    let id=sec.getAttribute("id");
+    let link=document.querySelector(`.nav-links a[href="#${id}"]`);
+    if(link && sec.getBoundingClientRect().top<=150 && sec.getBoundingClientRect().bottom>=150){
+      navLinks.forEach(l=>l.classList.remove("active"));
+      link.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
